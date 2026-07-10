@@ -1,0 +1,6 @@
+*.o
+*.out
+*.log
+raft_node
+build/
+.DS_Store
